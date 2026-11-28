@@ -320,4 +320,16 @@ JioHotstar_Analytics_Project/
 ├── reports/
 │   └── charts/
 │
-└── README.md
+└── README.md 
+
+
+## 📊 Dashboard Previews
+
+### Excel Dashboard
+
+![Excel Dashboard](dashboard_screenshots/Excel_Dashboard.png)
+
+### Power BI Dashboard
+
+![Power BI Dashboard](dashboard_screenshots/PowerBi_Dashboard.png) 
+
