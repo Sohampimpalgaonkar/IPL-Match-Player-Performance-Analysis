@@ -327,7 +327,7 @@ JioHotstar_Analytics_Project/
 
 ### Excel Dashboard
 
-![Excel Dashboard](dashboard_screenshots/Excel_Dashboard.png)
+![Excel Dashboard](dashboard_screenshots/Excel_dashboard.png)
 
 ### Power BI Dashboard
 
